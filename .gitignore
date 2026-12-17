@@ -1,0 +1,55 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+app.*.symbols
+app.*.map.json
+/android/app/debug
+/android/app/profile
+/android/app/release
+.widget_preview/
+
+# Environment: real env files stay local, only *.example is committed.
+.env
+.env.*
+!.env.example
+env/*.env
+!env/*.env.example
+
+# Signing secrets: never commit.
+android/key.properties
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+ios/Runner/GoogleService-Info.plist
+android/app/google-services.json
+
+# iOS/macOS pods and derived data
+ios/Pods/
+ios/.symlinks/

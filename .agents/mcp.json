@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dart": {
+      "type": "stdio",
+      "command": "dart",
+      "args": ["mcp-server"],
+      "note": "Official Dart/Flutter MCP from the Dart SDK. Needs dart on PATH."
+    }
+  },
+  "rule": "Only add an MCP server when a lane actually uses it in this project."
+}

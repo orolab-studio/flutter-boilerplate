@@ -1,0 +1,26 @@
+name: continuity
+
+# The kit workflow also installs shellcheck and markdownlint, then runs
+# scripts/test-install.sh. That script is the kit's own installer test:
+# it asserts this repo's .gitignore matches templates/gitignore.txt and
+# packs an npm tarball. Hoolumi is a Flutter app, Flutter is not
+# installed in this workflow, and the product docs are not markdownlint
+# clean. This job keeps the continuity invariants only.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch pull request base
+        if: github.event_name == 'pull_request'
+        run: git fetch origin "${{ github.base_ref }}"
+      - name: Continuity invariants
+        run: bash scripts/check-continuity.sh

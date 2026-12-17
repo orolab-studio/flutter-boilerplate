@@ -1,0 +1,26 @@
+{
+  "@@locale": "en",
+  "homeWelcomeTitle": "Build the next app faster",
+  "homeWelcomeDescription": "Clean Architecture, MVVM and Provider, with strict format, lint and no magic values.",
+  "homeVisitCount": "You have opened this app {visitCount} times.",
+  "@homeVisitCount": {
+    "placeholders": {
+      "visitCount": { "type": "int" }
+    }
+  },
+  "homeVisitCountEmpty": "Visit count is loading.",
+  "homeErrorTitle": "Could not load home",
+  "homeErrorDescription": "Something went wrong while reading local data.",
+  "retry": "Try again",
+  "settingsTitle": "Settings",
+  "settingsThemeTitle": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "settingsLanguageTitle": "Language",
+  "languageSystem": "System",
+  "languageEnglish": "English",
+  "languageVietnamese": "Vietnamese",
+  "routeNotFoundTitle": "Page not found",
+  "routeNotFoundDescription": "The requested route does not exist."
+}

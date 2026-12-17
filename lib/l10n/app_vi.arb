@@ -1,0 +1,26 @@
+{
+  "@@locale": "vi",
+  "homeWelcomeTitle": "Dựng app tiếp theo nhanh hơn",
+  "homeWelcomeDescription": "Clean Architecture, MVVM và Provider, với format, lint chặt và không magic value.",
+  "homeVisitCount": "Bạn đã mở app này {visitCount} lần.",
+  "@homeVisitCount": {
+    "placeholders": {
+      "visitCount": { "type": "int" }
+    }
+  },
+  "homeVisitCountEmpty": "Đang tải số lần mở app.",
+  "homeErrorTitle": "Không tải được trang chủ",
+  "homeErrorDescription": "Đã có lỗi khi đọc dữ liệu cục bộ.",
+  "retry": "Thử lại",
+  "settingsTitle": "Cài đặt",
+  "settingsThemeTitle": "Giao diện",
+  "themeSystem": "Hệ thống",
+  "themeLight": "Sáng",
+  "themeDark": "Tối",
+  "settingsLanguageTitle": "Ngôn ngữ",
+  "languageSystem": "Hệ thống",
+  "languageEnglish": "English",
+  "languageVietnamese": "Tiếng Việt",
+  "routeNotFoundTitle": "Không tìm thấy trang",
+  "routeNotFoundDescription": "Route được yêu cầu không tồn tại."
+}
