@@ -2,6 +2,7 @@
 # Blank lines and # comments are ignored.
 AGENTS.md
 CLAUDE.md
+.mcp.json
 .github/workflows/continuity.yml
 .cursor/rules/continuity.mdc
 .agents/skills/continue/SKILL.md
@@ -22,6 +23,7 @@ CLAUDE.md
 .claude/agents/debugger.md
 .claude/agents/handoff.md
 .cursor/hooks.json
+.cursor/mcp.json
 .cursor/agents/planner.md
 .cursor/agents/implementer.md
 .cursor/agents/tester.md

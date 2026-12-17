@@ -101,3 +101,8 @@ Repo đã apply agent handoff kit: `AGENTS.md` là protocol duy nhất,
 plan, bootstrap, roles, clean-arch, no-magic-values), trạng thái sống
 ở `docs/continuity/`. Nói `continue` hoặc `làm tiếp` là agent chạy
 đúng protocol.
+
+MCP đã cấu hình sẵn hai server: Dart (toolchain Flutter) và Context7
+(`https://mcp.context7.com/mcp`, tra tài liệu thư viện bản mới nhất,
+không cần key ở mức rate limit thấp). Claude Code đọc `.mcp.json`,
+Cursor đọc `.cursor/mcp.json`.

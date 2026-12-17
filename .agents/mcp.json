@@ -3,9 +3,15 @@
     "dart": {
       "type": "stdio",
       "command": "dart",
-      "args": ["mcp-server"],
+      "args": [
+        "mcp-server"
+      ],
       "note": "Official Dart/Flutter MCP from the Dart SDK. Needs dart on PATH."
+    },
+    "context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp"
     }
   },
-  "rule": "Only add an MCP server when a lane actually uses it in this project."
+  "rule": "Only add an MCP server when a lane actually uses it in this project. Dart and Context7 are the two in use: Dart for the Flutter toolchain, Context7 for up-to-date library docs."
 }
